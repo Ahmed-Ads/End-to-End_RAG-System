@@ -1,0 +1,101 @@
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Python Virtual Environments
+# ==========================================
+rag-env/
+.venv/
+venv/
+env/
+ENV/
+dlvenv/
+
+# ==========================================
+# Python Cache & Compiled Files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# Testing & Coverage
+# ==========================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ==========================================
+# Type Checking & Linting
+# ==========================================
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# ==========================================
+# Packaging & Build Artifacts
+# ==========================================
+*.egg-info/
+build/
+dist/
+
+# ==========================================
+# Jupyter
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Local Data & Vector Database
+# ==========================================
+data/
+
+# ==========================================
+# Knowledge Base
+# Ignore local datasets and downloaded documents.
+# Keep the demo directory placeholder only.
+# ==========================================
+knowledge_base/*
+!knowledge_base/demo/
+knowledge_base/demo/*
+!knowledge_base/demo/.gitkeep
+
+# ==========================================
+# External Repositories
+# ==========================================
+sklearn-source/
+
+# ==========================================
+# Frontend Dependencies & Build Artifacts
+# ==========================================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/.nuxt/
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+*.log
+*.tmp
+*.temp
+
+# ==========================================
+# Editors & IDEs
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
